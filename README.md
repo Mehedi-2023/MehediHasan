@@ -1,7 +1,9 @@
 <!-- ═══════════════ HEADER BANNER ═══════════════ -->
 <p align="center">
   
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=260&section=header&text=Mehedi%20Hasan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20Django%20%7C%20AI%20Agents&descAlignY=58&descSize=20" width="100%" alt="Banner" />
+  <!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=260&section=header&text=Mehedi%20Hasan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20Django%20%7C%20AI%20Agents&descAlignY=58&descSize=20" width="100%" alt="Banner" /> -->
+  <img src="./media/Neon Full Stack AI Developer Banner (1).png 
+      alt="Mehedi Hasan - Full Stack Developer and AI Agent Engineer" width="100%">
 </p>
 
 <!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
