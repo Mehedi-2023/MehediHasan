@@ -1,95 +1,89 @@
-<h1 align="center">
-  👋 Hi, I'm Mehedi Hasan 
-</h1>
+<!-- ═══════════════ HEADER BANNER ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=260&section=header&text=Mehedi%20Hasan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20Django%20%7C%20AI%20Agents&descAlignY=58&descSize=20" width="100%" alt="Banner" />
+</p>
 
-<h3 align="center">
-  Full Stack Developer • React Developer • Pythor Django Developer • Modern UI Builder
-</h3>
-
+<!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
 <p align="center">
   <a href="https://github.com/Mehedi-2023">
-    <img src="https://komarev.com/ghpvc/?username=Mehedi-2023&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&height=50&lines=Full+Stack+Developer;React+%26+Tailwind+CSS+Specialist;Python+%26+Django+REST+API+Builder;AI+Agents+%26+Automation+Enthusiast;Creative+UI%2FUX+Builder;Always+Learning+New+Technologies" alt="Typing SVG" />
   </a>
 </p>
 
+<!-- ═══════════════ BADGES ═══════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=24&center=true&vCenter=true&width=800&height=50&pause=1000&color=36BCF7&lines=Frontend+Developer;React+Developer;Tailwind+CSS+Specialist;Responsive+Web+Designer;Creative+UI%2FUX+Builder;Always+Learning+New+Technologies" />
+  <img src="https://komarev.com/ghpvc/?username=Mehedi-2023&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Mehedi-2023?label=Followers&style=for-the-badge&color=0e75b6&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Mehedi-2023?label=Stars&style=for-the-badge&color=yellow&logo=github" alt="Stars" />
+  <img src="https://img.shields.io/github/last-commit/Mehedi-2023/Mehedi-2023?style=for-the-badge&color=6C63FF" alt="Last Commit" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mehedi-2023">
-    <img src="https://img.shields.io/github/followers/Mehedi-2023?label=Followers&style=for-the-badge&color=0e75b6" />
-  </a>
-  <a href="https://github.com/Mehedi-2023?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Mehedi-2023?label=Stars&style=for-the-badge&color=yellow" />
-  </a>
+  <a href="#-featured-projects">Projects</a> •
+  <a href="#️-tech-stack">Tech Stack</a> •
+  <a href="#-github-stats">Stats</a> •
+  <a href="#-lets-connect">Contact</a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-## 👋 Hi, I'm Mehedi Hasan
+I'm a passionate **Full Stack Developer** who builds modern, responsive, and scalable web applications. I turn ideas and designs into working products using **React.js, Tailwind CSS, Python, Django, and REST APIs**, and I'm now exploring **AI agents and automation**.
 
-I'm a passionate **Full-Stack Developer** focused on building modern, responsive, scalable, and visually engaging web applications.
+> 🎯 **Goal:** build meaningful digital products that combine great design, powerful functionality, and reliable engineering.
 
-I work across both frontend and backend development, transforming ideas and designs into functional digital solutions using **React.js, JavaScript, Tailwind CSS, Python, Django, and REST API development**.
-
-I enjoy building seamless user experiences while developing robust backend systems, efficient APIs, and well-structured databases.
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 💡 What I Focus On
+- 🎨 Modern, clean UI/UX
+- 📱 Responsive design
+- ⚛️ Reusable React components
+- ⚙️ Django backends & REST APIs
+- 🗄️ Database design
+- ⚡ Performance optimization
 
-- 🎨 **Modern UI/UX:** Creating clean, intuitive, and visually appealing interfaces.
-- 📱 **Responsive Design:** Building applications that work seamlessly across devices.
-- ⚛️ **Frontend Development:** Developing interactive interfaces with reusable React components.
-- ⚙️ **Backend Development:** Building robust server-side applications using Python and Django.
-- 🔗 **API Development:** Designing and integrating RESTful APIs.
-- 🗄️ **Database Management:** Designing and managing structured and efficient databases.
-- ⚡ **Performance & Optimization:** Improving application speed and overall user experience.
-- 🧹 **Clean Code:** Writing reusable, maintainable, and well-organized code.
+</td>
+<td width="50%" valign="top">
 
-I'm continuously learning modern technologies, exploring better development practices, and improving my problem-solving skills.
+### ⚡ Quick Facts
+```yaml
+Name: Mehedi Hasan
+Role: Full Stack Developer
+Stack: React.js, Tailwind, Django
+Languages: JavaScript, Python
+Learning: Advanced React, AI Agents
+Location: Dhaka, Bangladesh 🇧🇩
+Open to: Freelance & Collaboration
+```
 
-**My goal is to build meaningful digital products that combine great design, powerful functionality, and reliable engineering.**
-
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python" />
-</p>
-
-### ⚛️ Full Stack Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,Django" />
-</p>
-
-### 🎨 UI / Design
-
-<p>
-  <img src="https://skillicons.dev/icons?i=figma"/>
-  <img src="https://skillicons.dev/icons?i=pixso"/>
-</p>
-
-### 🔧 Tools & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,Django" />
-</p>
-
-
----
-
-## 🔥 GitHub Streak
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mehedi-2023&theme=tokyonight&hide_border=false" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap,python,django,git,github,vscode,npm,figma&perline=14" alt="Tech icons" />
 </p>
+
+<details>
+<summary><b>📂 See the full breakdown</b></summary>
+<br>
+
+| Category | Technologies |
+|---|---|
+| 🎨 **Frontend** | React.js, JavaScript (ES6+), Tailwind CSS, Bootstrap, Vite, Framer Motion, Swiper |
+| ⚙️ **Backend** | Python, Django, Django REST Framework |
+| 🗄️ **Database** | SQLite, PostgreSQL |
+| 🤖 **AI** | AI Agents, Automation, API Integration |
+| 🧰 **Tools** | Git, GitHub, VS Code, npm, Figma, Pixso |
+
+</details>
 
 ---
 
@@ -97,87 +91,62 @@ I'm continuously learning modern technologies, exploring better development prac
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🎨 Frontend Development
-
-Building modern and responsive interfaces using:
-
-* React.js
-* JavaScript
-* Tailwind CSS
-* Bootstrap
-* Vite
+- React.js & JavaScript
+- Tailwind CSS & Bootstrap
+- Vite build tooling
+- Responsive layouts
 
 </td>
-
-<td width="50%">
+<td width="50%" valign="top">
 
 ### ✨ UI / UX Development
-
-Creating interfaces focused on:
-
-* Modern layouts
-* Responsive design
-* Animations
-* Micro-interactions
-* User experience
+- Modern layouts
+- Animations & micro-interactions
+- Design to code (Figma)
+- Great user experience
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### ⚛️ React Development
-
-Developing reusable and scalable components with:
-
-* Component architecture
-* React Hooks
-* React Router
-* State management
-* API integration
+- Component architecture
+- Hooks & React Router
+- State management
+- API integration
 
 </td>
-
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🚀 Website Development
-
-Creating:
-
-* Landing pages
-* Portfolio websites
-* Business websites
-* E-commerce interfaces
-* Interactive web applications
- 
-</td>
-
-<td width="50%">
-
-### 🚀 Backend Development
-
-Creating:
-
-* Landing pages
-* Portfolio websites
-* Business websites
-* E-commerce interfaces
-* Interactive web applications
-* AI Agents 
-* AI Automation 
+- Landing pages
+- Portfolio websites
+- Business websites
+- E-commerce interfaces
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<td width="50%">
+### ⚙️ Backend Development
+- Python & Django
+- REST API design
+- Authentication & permissions
+- Database modeling
 
-### 🚀 AI Agent Development
+</td>
+<td width="50%" valign="top">
 
-Creating:
-* AI Agents 
-* AI Automation 
+### 🤖 AI Agents & Automation
+- AI agent workflows
+- Task automation
+- LLM API integration
+- Smart web features
 
 </td>
 </tr>
@@ -187,90 +156,163 @@ Creating:
 
 ## 🚀 Featured Projects
 
+<!--
+  TIP: Add a screenshot for each project in an /assets folder, then uncomment the <img> lines.
+  Replace the YOUR_... links with your real live-demo and repo URLs.
+-->
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 🏋️ FitMaker
+A modern gym and fitness website with responsive layouts, animations, trainers, membership plans, and testimonials.
 
-A modern gym and fitness website built with React featuring responsive layouts, interactive components, animations, trainers, membership plans, testimonials, and more.
+<!-- <img src="assets/fitmaker.png" width="100%" /> -->
 
-**Tech:** React.js • Tailwind CSS • Framer Motion • Swiper
+**Tech:** `React.js` `Tailwind CSS` `Framer Motion` `Swiper`
 
----
+<a href="YOUR_FITMAKER_LIVE_LINK"><img src="https://img.shields.io/badge/Live_Demo-36BCF7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="YOUR_FITMAKER_REPO_LINK"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" /></a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🌱 Eco Bazar
+A clean, user-friendly e-commerce experience with a Django backend.
 
-A modern e-commerce interface focused on creating a clean and user-friendly shopping experience.
+<!-- <img src="assets/ecobazar.png" width="100%" /> -->
 
-**Tech:** React.js • Tailwind CSS • Swiper • React Icons • Python • Django 
+**Tech:** `React.js` `Tailwind CSS` `Swiper` `React Icons` `Python` `Django`
 
----
+<a href="YOUR_ECOBAZAR_LIVE_LINK"><img src="https://img.shields.io/badge/Live_Demo-36BCF7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="YOUR_ECOBAZAR_REPO_LINK"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🏠 Real Estate Platform
+An interactive property browsing and discovery platform.
 
-A modern real estate platform concept designed to provide an interactive property browsing and discovery experience.
+<!-- <img src="assets/realestate.png" width="100%" /> -->
 
-**Tech:** React.js • Tailwind CSS • JavaScript • Python • Django 
+**Tech:** `React.js` `Tailwind CSS` `JavaScript` `Python` `Django`
 
----
+<a href="YOUR_REALESTATE_LIVE_LINK"><img src="https://img.shields.io/badge/Live_Demo-36BCF7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="YOUR_REALESTATE_REPO_LINK"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" /></a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 💼 Personal Portfolio
+A responsive portfolio showcasing my skills, projects, and full stack work.
 
-A responsive personal portfolio showcasing my skills, projects, experience, and Full Stack development work.
+<!-- <img src="assets/portfolio.png" width="100%" /> -->
 
-**Tech:** React.js • Tailwind CSS • Framer Motion • Django 
+**Tech:** `React.js` `Tailwind CSS` `Framer Motion` `Django`
 
----
+<a href="YOUR_PORTFOLIO_LIVE_LINK"><img src="https://img.shields.io/badge/Live_Demo-36BCF7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="YOUR_PORTFOLIO_REPO_LINK"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" /></a>
 
-## 🌱 Currently Learning
+</td>
+</tr>
+</table>
 
-```text
-React Advanced Patterns
-        ↓
-State Management
-        ↓
-API Integration
-        ↓
-Backend Development
-        ↓
-Full-Stack Development
-        ↓
-AI Integration
-```
+<details>
+<summary><b>📌 Auto-updating pinned repo cards (replace YOUR_REPO)</b></summary>
+<br>
 
-I'm currently expanding my knowledge beyond frontend development and exploring technologies that can help me build complete, production-ready applications.
+<p align="center">
+  <a href="https://github.com/Mehedi-2023/YOUR_REPO_1">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mehedi-2023&repo=YOUR_REPO_1&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/Mehedi-2023/YOUR_REPO_2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mehedi-2023&repo=YOUR_REPO_2&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
 
----
-
-## 🎯 2026 Goals
-
-* 🚀 Build production-ready React applications
-* 🎨 Improve UI/UX design skills
-* ⚛️ Master advanced React patterns
-* 🔥 Learn advanced state management
-* 🌐 Improve API integration skills
-* 🐍 Develop stronger Django/Python skills
-* 🤖 Explore AI integration in web applications
-* 💼 Build more impressive portfolio projects
-* 📚 Contribute to open-source projects
+</details>
 
 ---
 
-## 💡 My Development Philosophy
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Mehedi-2023&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mehedi-2023&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mehedi-2023&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+### 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Mehedi-2023&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<!-- Needs the workflow in .github/workflows/snake.yml (included). Run it once from the Actions tab. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mehedi-2023/Mehedi-2023/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mehedi-2023/Mehedi-2023/output/snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Mehedi-2023/Mehedi-2023/output/snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 🌱 Currently Learning & 🎯 2026 Goals
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌱 Currently Learning
+- ⚛️ Advanced React patterns
+- 🔥 State management
+- 🐍 Deeper Django & REST APIs
+- 🤖 AI agents & AI integration
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 2026 Goals
+- 🚀 Ship production-ready React apps
+- 🎨 Level up UI/UX design skills
+- 🌐 Master API integration
+- 🤖 Build and deploy AI agents
+- 📚 Contribute to open source
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💡 Development Philosophy
 
 > **"Don't just build applications. Build complete solutions that make a difference."**
 
-I believe great full-stack development is about connecting every layer of an application to create seamless, reliable, and meaningful digital experiences:
+Great full stack work connects every layer:
 
-**Frontend + Backend + Database + Security + Performance + User Experience + AI Integration + Build AI Agents**
+`Frontend` + `Backend` + `Database` + `Security` + `Performance` + `UX` + `AI`
 
-My goal is to develop applications that are not only visually appealing but also scalable, secure, efficient, responsive, and maintainable. I focus on writing clean code, designing robust architectures, solving real-world problems, and continuously learning modern technologies to build better software.
+> 🧠 **Mindset:** *Think like a problem solver, design like a creator, and develop like an engineer.*
 
-My Development Mindset
-"Think like a problem solver, design like a creator, and develop like an engineer."
 ---
 
-## 📈 My GitHub Activity
+## 💬 Quote of the Day
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mehedi-2023&theme=tokyo-night&hide_border=true" width="95%"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
 </p>
 
 ---
@@ -278,45 +320,19 @@ My Development Mindset
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.facebook.com/profile.php?id=100071219912935">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="https://github.com/Mehedi-2023">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <a href="https://github.com/Mehedi-2023"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.facebook.com/profile.php?id=100071219912935"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
 ---
 
-## ⚡ Quick Facts
+<h3 align="center">🚀 Building • Learning • Creating</h3>
 
-```yaml
-Name: Mehedi Hasan 
-Role: Full Stack Developer
-Specialization: React.js, Django 
-UI: Tailwind CSS
-Languages: JavaScript, Python
-Currently Learning: Advanced React & Backend Development & AI Agents 
-Interests:
-  - Web Development
-  - UI/UX Design
-  - Animation
-  - AI Integration
-  - AI Agents
-  - AI Automotion 
-  - Open Source
-```
-
----
-
-<h3 align="center">
-  🚀 Building • Learning • Creating
-</h3>
+<p align="center">Thanks for visiting my profile! ⭐</p>
 
 <p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:6C63FF&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="Footer" />
 </p>
