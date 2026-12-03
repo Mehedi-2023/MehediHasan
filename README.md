@@ -1,5 +1,6 @@
 <!-- ═══════════════ HEADER BANNER ═══════════════ -->
 <p align="center">
+  
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=260&section=header&text=Mehedi%20Hasan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20Django%20%7C%20AI%20Agents&descAlignY=58&descSize=20" width="100%" alt="Banner" />
 </p>
 
@@ -67,8 +68,41 @@ Open to: Freelance & Collaboration
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap,python,django,git,github,vscode,npm,figma&perline=14" alt="Tech icons" />
+## 🛠️ Tech Stack
+
+### 💻 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python" />
+</p>
+
+### ⚛️ Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap" />
+</p>
+
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=django,python,postgres,sqlite,postman" />
+</p>
+
+### 🤖 AI Agents & Automation
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+</p>
+
+### 🎨 UI / Design
+<p>
+  <img src="https://skillicons.dev/icons?i=figma" />
+  <img src="https://img.shields.io/badge/Pixso-00C2A8?style=for-the-badge&logoColor=white" />
+</p>
+
+### 🔧 Tools & Development
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm" />
 </p>
 
 <details>
